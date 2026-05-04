@@ -1,0 +1,142 @@
+This file is to read the data aysnc way:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\05_streams> cd..
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training> cd 06_file_sync_async_promise
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 0 bytes
+File content:
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise> node sync_file.js
+File has sized to: 49 bytes
+File content: This is the recommended way to learn the Node JS.
+PS C:\Users\FTAEC\Documents\Work-Space-Node\Node-training\06_file_sync_async_promise>

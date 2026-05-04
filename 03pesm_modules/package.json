@@ -1,0 +1,14 @@
+{
+    "name": "03pcjs_modules",
+     "version": "1.0.0",
+     "description": "A simple math module",
+     "main": "math_modules.js",
+     "scripts": {
+        "start": "node modular_code.js",
+         "test": "echo \"Error: no test specified\" && exit 1"
+     },
+     "author": "Sachin",
+     "license": "ISC",
+     "type": "module"
+
+}

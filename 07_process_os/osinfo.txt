@@ -1,0 +1,12 @@
+Release: 10.0.22631
+Uptime: ~8577min
+CPU model: 12th Gen Intel(R) Core(TM) i5-1235U
+User name: FTAEC
+System: Windows_NT
+Home dir: C:\Users\FTAEC
+System: Windows_NT
+Uptime: ~8580min
+Home dir: C:\Users\FTAEC
+CPU model: 12th Gen Intel(R) Core(TM) i5-1235U
+User name: FTAEC
+Release: 10.0.22631
