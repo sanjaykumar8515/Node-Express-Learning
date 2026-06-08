@@ -1,7 +1,7 @@
-const maxTime=1000;
-const name="Math Module";
+var maxTime=1000;
+var name="Math Module";
 
-const subtract = (large, small, callback) => {
+var  subtract = (large, small, callback) => {
     const waitTime = Math.floor(Math.random() * (maxTime+1));
         if(large < small) {
            setTimeout(function() {

@@ -1,0 +1,14 @@
+doctype 
+html
+    head
+        title Add new comment
+    body 
+        h3 Comment Details
+        form(id='form', action='/comments/create', method='post')    
+            label(for="author") Author 
+            input(type='text', name='author', id='author')
+            <br/><br/>
+            label(for='text') Comment
+            input(type='text', name='text', id='text')
+            <br/><br/>
+            input(type='submit', value='Add Comment ')

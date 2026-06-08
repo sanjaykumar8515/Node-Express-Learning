@@ -1,0 +1,14 @@
+doctype 
+html
+    head
+        title Edit existing comment
+    body 
+        h3 Comment Details
+        form(id='form', action='/comments/edit/${comment.id}', method='post')    
+            label(for="author") Author 
+            input(type='text', name='author', id='author', value=`${comment.author}`)
+            <br/><br/>
+            label(for='text') Comment
+            input(type='text', name='text', id='text', value=`${comment.text}`)
+            <br/><br/>
+            input(type='submit', value='Update Comment ')

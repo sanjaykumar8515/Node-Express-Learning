@@ -1,0 +1,15 @@
+doctype 
+html 
+  head
+    title  Add new employee
+  body
+    h3 Employee Details 
+    form( id='form' action="/employee/create" method="post")
+      p
+        label(for="name") Name: 
+        input(type="text" name="empname" id="name")
+      p
+        label(for="location") Location: 
+        input(type="text" name="emplocation" id="location")
+      p
+        input(type="submit" value="Add Employee")

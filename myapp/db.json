@@ -1,0 +1,29 @@
+{
+    "comments":[
+        { 
+            "author":"John Doe",
+            "text": "React is simple",
+            "id": "SP$FEEK123dz$CL"
+        },
+        { 
+            "author":"Raj",
+            "text": "React is fast",
+            "id": "SP$FEEK123dz$CL2"
+        },
+        { 
+            "author":"Vinay",
+            "text": "React can be used for mobile apps",
+            "id": "SP$FEEK123dz$CL3"
+        },
+        { 
+            "author":"Sachin",
+            "text": "Express is a Node.js framework",
+            "id": "SP$FEEK123dz$CL4"
+        },
+        { 
+            "author":"Rohit",
+            "text": "MongoDB is a NoSQL database",
+            "id": "SP$FEEK123dz$CL5"
+        }
+    ]
+}

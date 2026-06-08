@@ -1,5 +1,6 @@
 var maxTime=1000; // 1 second
 //subtract API - Implementation of callback
+
 var subtract = function(large, small, callback) {
     var waitTime = Math.floor(Math.random() * (maxTime+1)); // random time between 0 and maxTime milliseconds 
         if(large < small) {
@@ -16,13 +17,16 @@ var subtract = function(large, small, callback) {
     
 };
 //user of the subtract API
-var handleCallback = function(error, result,time) {
-    if(error) {
-        console.log("Error: " + error.message +" ("+ time + "ms)");
+
+var handleCallback= function(error, result, time){
+    if(erroe){
+        console.log("Error: " + error.message + " (" + time + "ms)");
     } else {
-        console.log("Returned value is: " + result + " ("+ time + "ms)");
+        console.log("Returned value is: " + result + " (" + time + "ms)");
     }
-}
+
+};
+
 
 console.log("Calling subtract for 100 and 5");
 subtract(100, 5, handleCallback);
